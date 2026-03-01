@@ -1,0 +1,63 @@
+[
+{
+    "id": 1, 
+    "name": "Disco Ball Candle", 
+    "pricePoint": "$", 
+    "audience": "Candle Lovers", 
+    "image":"https://tinyurl.com/39xc9h6y (https://tinyurl.com/39xc9h6y)", 
+    "description":"A party in a candle", 
+    "submittedBy":"Sasha", 
+    "submittedOn":"2022-09-04T14:48:00" 
+},
+{
+    "id": 2,
+    "name": "Mini Matcha Kit",
+    "pricePoint": "$$",
+    "audience": "Tea Fans",
+    "image": "https://images.unsplash.com/photo-1515823662972-da6a2e4d3002",
+    "description": "Starter set for making matcha at home",
+    "submittedBy": "Noah",
+    "submittedOn": "2023-01-12T10:21:00"
+},
+{
+    "id": 3,
+    "name": "Pocket Sketch Journal",
+    "pricePoint": "$",
+    "audience": "Artists",
+    "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a",
+    "description": "A compact journal for drawing anywhere",
+    "submittedBy": "Mia",
+    "submittedOn": "2023-03-05T16:42:00"
+},
+{
+    "id": 4,
+    "name": "Portable Bluetooth Speaker",
+    "pricePoint": "$$$",
+    "audience": "Music Lovers",
+    "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab",
+    "description": "Small speaker with big sound",
+    "submittedBy": "Ethan",
+    "submittedOn": "2023-06-18T08:30:00"
+},
+{
+    "id": 5,
+    "name": "Desk Plant Trio",
+    "pricePoint": "$$",
+    "audience": "Plant Parents",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411",
+    "description": "Three low-maintenance plants for any desk",
+    "submittedBy": "Ava",
+    "submittedOn": "2023-09-09T13:15:00"
+},
+{
+    "id": 6,
+    "name": "Retro Film Camera",
+    "pricePoint": "$$$",
+    "audience": "Photographers",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+    "description": "Classic point-and-shoot for weekend adventures",
+    "submittedBy": "Liam",
+    "submittedOn": "2024-02-14T19:05:00"
+}
+
+]
